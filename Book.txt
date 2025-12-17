@@ -1,0 +1,11 @@
+B001|The Midnight Library|16|Matt Haig
+B002|Where the Crawdads Sing|18|Delia Owens
+B003|Atomic Habits|27|James Clear
+B004|The Silent patient|11|Alex Michaelides
+B005|Educated|18|Tara Westover
+B006|The Vanishing Half|17|Brit Bennett
+B007|The Song of Achilles|10|Madeline Miller
+B008|The Hate U Give|22|Angie Thomas
+B009|The Nightingale|17|Kristin Hannah
+B010|The Giver of Stars|15|Jojo Moyes
+$
